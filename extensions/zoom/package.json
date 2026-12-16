@@ -324,7 +324,7 @@
     ]
   },
   "dependencies": {
-    "@raycast/api": "^2.5.0",
+    "@raycast/api": "^2.17.1",
     "@raycast/utils": "^2.2.7",
     "date-fns": "^4.4.0",
     "lodash": "^4.18.1"
@@ -334,7 +334,7 @@
     "@types/lodash": "^4.17.24",
     "@types/node": "^26.0.1",
     "@types/react": "^19.2.17",
-    "eslint": "^10.5.0",
+    "eslint": "^10.17.0",
     "prettier": "^3.8.4",
     "typescript": "^6.0.3"
   },
